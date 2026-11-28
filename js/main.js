@@ -59,9 +59,19 @@ function initChannelHint() {
 
   const updatePlaceholder = () => {
     const selected = document.querySelector('input[name="channel"]:checked')?.value;
-    phoneInput.placeholder = selected === 'Telegram'
-      ? '+380 (XX) XXX-XX-XX или @username'
-      : '+380 (XX) XXX-XX-XX';
+    const isTelegram = selected === 'Telegram';
+
+    if (isTelegram) {
+      phoneInput.type = 'text';
+      phoneInput.setAttribute('inputmode', 'text');
+      phoneInput.setAttribute('autocomplete', 'username');
+      phoneInput.placeholder = '@username или +380 (XX) XXX-XX-XX';
+    } else {
+      phoneInput.type = 'tel';
+      phoneInput.setAttribute('inputmode', 'tel');
+      phoneInput.setAttribute('autocomplete', 'tel');
+      phoneInput.placeholder = '+380 (XX) XXX-XX-XX';
+    }
   };
 
   radios.forEach((radio) => radio.addEventListener('change', updatePlaceholder));
