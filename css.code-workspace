@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Downloads/css"
+		},
+		{
+			"path": "../../../../Downloads/js"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "js"
+	}
+}

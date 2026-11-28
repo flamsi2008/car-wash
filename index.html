@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прибой — премиальная автомойка в Одессе</title>
+  <meta name="description" content="Автомойка и детейлинг в Одессе: мойка, химчистка, полировка. Быстрая запись онлайн и в Telegram.">
+  <!-- Удалите следующую строку, когда замените демо-данные на настоящие -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0e12">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Прибой — премиальная автомойка в Одессе">
+  <meta property="og:description" content="Мойка, химчистка и полировка в Одессе. Демонстрационный сайт.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1761312834150-4beefff097a7?fm=jpg&q=70&w=1200&auto=format&fit=crop">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <p class="demo">Демонстрационный сайт: название, цены, контакты и отзывы приведены для примера.</p>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">ПРИ<span>БОЙ</span></a>
+      <button class="burger" id="burger" type="button" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero__photo" src="https://images.unsplash.com/photo-1761312834150-4beefff097a7?fm=jpg&q=75&w=2000&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1761312834150-4beefff097a7?fm=jpg&q=70&w=640&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?fm=jpg&q=70&w=960&auto=format&fit=crop 960w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?fm=jpg&q=70&w=1280&auto=format&fit=crop 1280w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?fm=jpg&q=70&w=1600&auto=format&fit=crop 1600w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?fm=jpg&q=70&w=2000&auto=format&fit=crop 2000w" sizes="(orientation: portrait) 160vh, 100vw" alt="Чёрный автомобиль в мыльной пене во время мойки" fetchpriority="high">
+      <div class="container hero__content">
+        <p class="eyebrow">Автомойка и детейлинг · Одесса</p>
+        <h1>Безупречный блеск вашего автомобиля</h1>
+        <p class="hero__lead">Деликатная мойка, уход за салоном и защита кузова. Выберите услугу и оставьте заявку за пару секунд.</p>
+        <div class="actions">
+          <a class="btn" href="#contacts">Записаться</a>
+          <a class="btn btn--outline" href="#services">Услуги и цены</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2>Услуги и цены</h2>
+        <p class="section__note">Демонстрационные цены для легкового автомобиля.</p>
+        <div class="grid">
+          <article class="service reveal">
+            <h3>Экспресс-мойка</h3>
+            <p>Быстро освежить кузов между поездками.</p>
+            <ul><li>Активная пена</li><li>Мойка под давлением</li><li>Турбосушка</li></ul>
+            <p class="service__price"><strong>250 грн</strong> <span>20 мин</span></p>
+            <a class="btn btn--outline" href="#contacts" data-telegram="Экспресс-мойка" aria-label="Записаться: Экспресс-мойка">Записаться</a>
+          </article>
+          <article class="service service--hot reveal">
+            <span class="badge">Оптимальный выбор</span><h3>Комплекс</h3>
+            <p>Чистый кузов и салон за один визит.</p>
+            <ul><li>Всё из экспресс-мойки</li><li>Пылесос и коврики</li><li>Стёкла и панель</li></ul>
+            <p class="service__price"><strong>550 грн</strong> <span>60 мин</span></p>
+            <a class="btn btn--outline" href="#contacts" data-telegram="Комплекс" aria-label="Записаться: Комплекс">Записаться</a>
+          </article>
+          <article class="service reveal">
+            <h3>Премиум-уход</h3>
+            <p>Комплекс с защитой и блеском.</p>
+            <ul><li>Всё из комплекса</li><li>Жидкий воск</li><li>Чернение шин</li></ul>
+            <p class="service__price"><strong>950 грн</strong> <span>90 мин</span></p>
+            <a class="btn btn--outline" href="#contacts" data-telegram="Премиум-уход" aria-label="Записаться: Премиум-уход">Записаться</a>
+          </article>
+          <article class="service reveal">
+            <h3>Химчистка салона</h3>
+            <p>Глубокая очистка сидений и обшивки.</p>
+            <ul><li>Сиденья и потолок</li><li>Дверные карты</li><li>Просушка</li></ul>
+            <p class="service__price"><strong>2500 грн</strong> <span>от 4 часов</span></p>
+            <a class="btn btn--outline" href="#contacts" data-telegram="Химчистка салона" aria-label="Записаться: Химчистка салона">Записаться</a>
+          </article>
+          <article class="service reveal">
+            <h3>Полировка кузова</h3>
+            <p>Восстановление глубины цвета.</p>
+            <ul><li>Подготовка поверхности</li><li>Мягкая полировка</li><li>Защитный состав</li></ul>
+            <p class="service__price"><strong>3200 грн</strong> <span>от 5 часов</span></p>
+            <a class="btn btn--outline" href="#contacts" data-telegram="Полировка кузова" aria-label="Записаться: Полировка кузова">Записаться</a>
+          </article>
+          <article class="service reveal">
+            <h3>Мойка двигателя</h3>
+            <p>Аккуратная очистка подкапотного пространства.</p>
+            <ul><li>Защита электрики</li><li>Деликатный состав</li><li>Просушка</li></ul>
+            <p class="service__price"><strong>400 грн</strong> <span>30 мин</span></p>
+            <a class="btn btn--outline" href="#contacts" data-telegram="Мойка двигателя" aria-label="Записаться: Мойка двигателя">Записаться</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="advantages">
+      <div class="container">
+        <h2>Почему выбирают нас</h2>
+        <p class="section__note">Пример преимуществ: оставьте только те, что соответствуют вашей мойке.</p>
+        <ul class="grid advantages">
+          <li class="reveal"><h3>Бережные составы</h3><p>Подбираем химию под тип поверхности и не используем жёсткие щётки.</p></li>
+          <li class="reveal"><h3>Запись на время</h3><p>Вы приезжаете к назначенному часу и не стоите в очереди.</p></li>
+          <li class="reveal"><h3>Понятные цены</h3><p>Стоимость согласуется до начала работ.</p></li>
+          <li class="reveal"><h3>Контроль качества</h3><p>Перед выдачей осматриваем автомобиль вместе с вами.</p></li>
+          <li class="reveal"><h3>Зона ожидания</h3><p>Место отдыха с кофе и Wi-Fi, пока идёт работа.</p></li>
+          <li class="reveal"><h3>Забота о деталях</h3><p>Диски, пороги и стёкла проверяем отдельно.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2>Галерея</h2>
+        <p class="section__note">Иллюстративные фото с Unsplash, это не работы конкретной мойки.</p>
+        <div class="grid">
+          <button class="shot reveal" type="button" data-full="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?fm=jpg&q=75&w=1600&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?fm=jpg&q=75&w=800&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?fm=jpg&q=70&w=400&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?fm=jpg&q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?fm=jpg&q=70&w=1200&auto=format&fit=crop 1200w" sizes="(max-width: 680px) 94vw, (max-width: 1024px) 47vw, 370px" alt="Чёрный автомобиль, чёрно-белое фото" width="800" height="600" loading="lazy">
+          </button>
+          <button class="shot reveal" type="button" data-full="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?fm=jpg&q=75&w=1600&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?fm=jpg&q=75&w=800&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?fm=jpg&q=70&w=400&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?fm=jpg&q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?fm=jpg&q=70&w=1200&auto=format&fit=crop 1200w" sizes="(max-width: 680px) 94vw, (max-width: 1024px) 47vw, 370px" alt="Серый автомобиль в мыльной пене" width="800" height="600" loading="lazy">
+          </button>
+          <button class="shot reveal" type="button" data-full="https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?fm=jpg&q=75&w=1600&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?fm=jpg&q=75&w=800&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?fm=jpg&q=70&w=400&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?fm=jpg&q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?fm=jpg&q=70&w=1200&auto=format&fit=crop 1200w" sizes="(max-width: 680px) 94vw, (max-width: 1024px) 47vw, 370px" alt="Нанесение пены на чёрный спорткар" width="800" height="600" loading="lazy">
+          </button>
+          <button class="shot reveal" type="button" data-full="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?fm=jpg&q=75&w=1600&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?fm=jpg&q=75&w=800&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?fm=jpg&q=70&w=400&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1607860108855-64acf2078ed9?fm=jpg&q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1607860108855-64acf2078ed9?fm=jpg&q=70&w=1200&auto=format&fit=crop 1200w" sizes="(max-width: 680px) 94vw, (max-width: 1024px) 47vw, 370px" alt="Ополаскивание чёрного купе водой" width="800" height="600" loading="lazy">
+          </button>
+          <button class="shot reveal" type="button" data-full="https://images.unsplash.com/photo-1708805283017-c662be2c7a44?fm=jpg&q=75&w=1600&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1708805283017-c662be2c7a44?fm=jpg&q=75&w=800&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1708805283017-c662be2c7a44?fm=jpg&q=70&w=400&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1708805283017-c662be2c7a44?fm=jpg&q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1708805283017-c662be2c7a44?fm=jpg&q=70&w=1200&auto=format&fit=crop 1200w" sizes="(max-width: 680px) 94vw, (max-width: 1024px) 47vw, 370px" alt="Колесо автомобиля на мокрой поверхности" width="800" height="600" loading="lazy">
+          </button>
+          <button class="shot reveal" type="button" data-full="https://images.unsplash.com/photo-1652454449601-e83b62eabe94?fm=jpg&q=75&w=1600&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1652454449601-e83b62eabe94?fm=jpg&q=75&w=800&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1652454449601-e83b62eabe94?fm=jpg&q=70&w=400&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1652454449601-e83b62eabe94?fm=jpg&q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1652454449601-e83b62eabe94?fm=jpg&q=70&w=1200&auto=format&fit=crop 1200w" sizes="(max-width: 680px) 94vw, (max-width: 1024px) 47vw, 370px" alt="Салон автомобиля" width="800" height="600" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="reviews">
+      <div class="container">
+        <h2>Отзывы клиентов</h2>
+        <p class="section__note">Шаблоны для настоящих отзывов.</p>
+        <div class="grid">
+          <figure class="review reveal">
+            <span class="badge">Демо-шаблон</span>
+            <blockquote>Здесь будет настоящий отзыв клиента о качестве мойки.</blockquote>
+            <figcaption>Имя клиента · дата отзыва</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <span class="badge">Демо-шаблон</span>
+            <blockquote>Здесь будет настоящий отзыв клиента об уходе за салоном.</blockquote>
+            <figcaption>Имя клиента · дата отзыва</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <span class="badge">Демо-шаблон</span>
+            <blockquote>Здесь будет настоящий отзыв клиента о записи и обслуживании.</blockquote>
+            <figcaption>Имя клиента · дата отзыва</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="reveal">
+          <h2>Контакты</h2>
+          <dl>
+            <dt>Адрес</dt><dd>г. Одесса, ул. [укажите улицу и дом]</dd>
+            <dt>Телефон</dt><dd>+38 (0XX) XXX-XX-XX (демо)</dd>
+            <dt>Режим работы</dt><dd>Ежедневно 08:00–21:00 (демо)</dd>
+          </dl>
+        </div>
+
+        <div class="cta reveal">
+          <h3>Быстрая запись</h3>
+          <p>Оставьте контакты — администратор подберёт свободное время и подтвердит запись.</p>
+
+          <form class="booking-form" id="bookingForm">
+            <input class="trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field">
+              <label for="bookService">Услуга</label>
+              <select id="bookService" name="service">
+                <option value="Экспресс-мойка (250 грн)">Экспресс-мойка — 250 грн</option>
+                <option value="Комплекс (550 грн)" selected>Комплекс — 550 грн</option>
+                <option value="Премиум-уход (950 грн)">Премиум-уход — 950 грн</option>
+                <option value="Химчистка салона (2500 грн)">Химчистка салона — 2500 грн</option>
+                <option value="Полировка кузова (3200 грн)">Полировка кузова — 3200 грн</option>
+                <option value="Мойка двигателя (400 грн)">Мойка двигателя — 400 грн</option>
+              </select>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="bookName">Имя</label>
+                <input id="bookName" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Как к вам обращаться" required>
+              </div>
+              <div class="field">
+                <label for="bookPhone">Телефон</label>
+                <input id="bookPhone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+380 (XX) XXX-XX-XX" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="bookNote">Удобное время и авто</label>
+              <input id="bookNote" name="note" type="text" maxlength="300" placeholder="Например: сегодня к 18:00, Mazda 3">
+              <div class="quick-tags" aria-label="Быстрые подсказки по времени">
+                <button type="button" class="quick-tag" data-fill="Сегодня по возможности">Сегодня</button>
+                <button type="button" class="quick-tag" data-fill="Завтра утром">Завтра утром</button>
+                <button type="button" class="quick-tag" data-fill="Завтра вечером">Завтра вечером</button>
+              </div>
+            </div>
+
+            <fieldset class="field">
+              <legend>Как с вами связаться?</legend>
+              <div class="contact-ways">
+                <label class="way-chip">
+                  <input type="radio" name="channel" value="Звонок" checked>
+                  <span>Позвонить</span>
+                </label>
+                <label class="way-chip">
+                  <input type="radio" name="channel" value="Telegram">
+                  <span>Telegram</span>
+                </label>
+                <label class="way-chip">
+                  <input type="radio" name="channel" value="Viber">
+                  <span>Viber</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <button class="btn" type="submit" id="bookingSubmit">Отправить заявку</button>
+            <p class="cta__status" id="telegramStatus" role="status"></p>
+          </form>
+
+          <div class="cta__actions">
+            <a class="btn btn--outline" href="#contacts" data-telegram="">Наш Telegram</a>
+            <a class="btn btn--outline" id="callLink" href="#contacts" hidden>Позвонить нам</a>
+            <a class="btn btn--outline" id="viberLink" href="#contacts" hidden>Наш Viber</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Прибой · демо-проект</span>
+      <a href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр фото">
+    <button type="button" id="lightboxClose" aria-label="Закрыть">×</button>
+    <img id="lightboxImage" src="favicon.svg" alt="">
+  </dialog>
+</body>
+</html>
