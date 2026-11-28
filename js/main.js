@@ -79,11 +79,6 @@ function initChannelHint() {
   phoneInput.updatePlaceholder = updatePlaceholder;
 }
 
-  radios.forEach((radio) => radio.addEventListener('change', updatePlaceholder));
-  updatePlaceholder();
-  phoneInput.updatePlaceholder = updatePlaceholder;
-
-
 /* ===== Отправка формы заявки в Telegram ===== */
 function initBookingForm() {
   const form = document.getElementById('bookingForm');
