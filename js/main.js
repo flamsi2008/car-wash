@@ -4,7 +4,8 @@
    Здесь только открытые данные. Токен бота хранится на сервере. */
 const CONFIG = {
   telegramUsername: 'PavelDurov_monker',
-  phone: '+380970000000', // например +380XXXXXXXXX; пока пусто, кнопки звонка и Viber скрыты
+  phone: '+380970000000', // например +380XXXXXXXXX; если пусто, кнопки звонка и Viber скрыты
+  viberUrl: '', // необязательно: например 'https://vb.me/...' или 'https://viber.click/...'
 };
 
 /* ===== Автоподстановка услуги и ссылка в Telegram ===== */
@@ -139,12 +140,19 @@ function initBookingForm() {
 function initPhoneLinks() {
   const status = document.getElementById('telegramStatus');
   const number = CONFIG.phone.replace(/[^\d+]/g, '');
+  const viberDigits = number.replace(/\D/g, '');
   const call = document.getElementById('callLink');
   const viber = document.getElementById('viberLink');
   if (!number || !call || !viber) return;
 
+  const customViber = (CONFIG.viberUrl || '').trim();
+
   call.href = `tel:${number}`;
-  viber.href = `viber://chat?number=${encodeURIComponent(number)}`;
+  viber.href = customViber || `viber://chat?number=${encodeURIComponent(viberDigits)}`;
+  if (customViber) {
+    viber.target = '_blank';
+    viber.rel = 'noopener noreferrer';
+  }
   call.hidden = viber.hidden = false;
 
   // На компьютере номер копируется в буфер обмена
@@ -152,8 +160,8 @@ function initPhoneLinks() {
     if (window.matchMedia('(pointer: coarse)').matches || !navigator.clipboard) return;
     event.preventDefault();
     navigator.clipboard.writeText(number)
-      .then(() => { status.textContent = `Номер скопирован: ${number}`; })
-      .catch(() => { status.textContent = `Наш номер: ${number}`; });
+      .then(() => { if (status) status.textContent = `Номер скопирован: ${number}`; })
+      .catch(() => { if (status) status.textContent = `Наш номер: ${number}`; });
   });
 }
 
