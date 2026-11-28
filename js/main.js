@@ -5,7 +5,7 @@
 const CONFIG = {
   telegramUsername: 'PavelDurov_monker',
   phone: '+380970000000', // например +380XXXXXXXXX; если пусто, кнопки звонка и Viber скрыты
-  viberUrl: '', // необязательно: например 'https://vb.me/...' или 'https://viber.click/...'
+  viberUrl: 'https://viber.me/380664992516', // необязательно: например 'https://vb.me/...' или 'https://viber.click/...'
 };
 
 /* ===== Автоподстановка услуги и ссылка в Telegram ===== */
