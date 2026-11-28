@@ -59,7 +59,7 @@ function initChannelHint() {
 
   const updatePlaceholder = () => {
     const selected = document.querySelector('input[name="channel"]:checked')?.value;
-    const isTelegram = selected === 'Telegram';
+    const isTelegram = selected?.toLowerCase() === 'telegram';
 
     if (isTelegram) {
       phoneInput.type = 'text';
@@ -78,6 +78,11 @@ function initChannelHint() {
   updatePlaceholder();
   phoneInput.updatePlaceholder = updatePlaceholder;
 }
+
+  radios.forEach((radio) => radio.addEventListener('change', updatePlaceholder));
+  updatePlaceholder();
+  phoneInput.updatePlaceholder = updatePlaceholder;
+
 
 /* ===== Отправка формы заявки в Telegram ===== */
 function initBookingForm() {
