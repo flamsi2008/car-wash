@@ -219,13 +219,43 @@ function initGallery() {
   const closeBtn = document.getElementById('lightboxClose');
   if (!dialog || !image || !closeBtn) return;
 
-  document.querySelectorAll('.shot').forEach((button) => {
-    button.addEventListener('click', () => {
-      const img = button.querySelector('img');
-      image.src = button.dataset.full || (img ? img.src : '');
-      image.alt = img ? img.alt : '';
+  const shots = Array.from(document.querySelectorAll('.shot'));
+  const count = document.getElementById('lightboxCount');
+  let current = 0;
+
+  // Показывает фото по номеру, листание идёт по кругу
+  const show = (index) => {
+    current = (index + shots.length) % shots.length;
+    const shot = shots[current];
+    image.src = shot.dataset.full;
+    image.alt = shot.querySelector('img').alt;
+    if (count) count.textContent = `${current + 1} из ${shots.length}`;
+  };
+
+  shots.forEach((shot, index) => {
+    shot.addEventListener('click', () => {
+      show(index);
       dialog.showModal();
     });
+  });
+
+  document.getElementById('lightboxPrev')?.addEventListener('click', () => show(current - 1));
+  document.getElementById('lightboxNext')?.addEventListener('click', () => show(current + 1));
+  dialog.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+
+  // Свайп на телефоне
+  let startX = null;
+  dialog.addEventListener('touchstart', (event) => {
+    startX = event.touches.length === 1 ? event.touches[0].clientX : null;
+  }, { passive: true });
+  dialog.addEventListener('touchend', (event) => {
+    if (startX === null) return;
+    const shift = event.changedTouches[0].clientX - startX;
+    if (Math.abs(shift) > 50) show(current + (shift < 0 ? 1 : -1));
+    startX = null;
   });
 
   closeBtn.addEventListener('click', () => dialog.close());

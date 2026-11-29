@@ -3,7 +3,8 @@
 Статический проект на HTML, CSS и JavaScript без сборки и платных библиотек.
 
 ## Структура
-- `index.html` — страница
+- `index.html` — главная страница
+- `gallery.html` — галерея и отзывы
 - `css/style.css` — стили
 - `js/main.js` — меню, анимации, галерея, Telegram
 - `functions/api/booking.js` — отправка заявок
